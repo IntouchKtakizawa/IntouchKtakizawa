@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**IntouchKtakizawa/IntouchKtakizawa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# `KENTA.`
+### build things that should exist.
 
-Here are some ideas to get you started:
+**Software Developer · Musician · Student · Tech Director**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Bangkok, Thailand 🇹🇭
+
+<br>
+
+`SOFTWARE`　`AI`　`MUSIC`　`EDUCATION`　`CREATIVE TECH`
+
+</div>
+
+---
+
+```text
+KENTA SYSTEM // ONLINE
+
+> whoami
+  Intouch "Kenta" Takizawa
+
+> status
+  building, learning, probably debugging
+
+> location
+  Bangkok, Thailand
+
+> philosophy
+  Don't just learn it. Build something with it.
