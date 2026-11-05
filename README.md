@@ -1,8 +1,7 @@
 # Hi, I'm Kenta
 
 I'm a Year 10 student software developer based in Bangkok. I'm interested in software, AI, web development, and building projects I can use, test, and keep improving.
-
-[Portfolio](https://kentalabs.vercel.app) · [CV](https://github.com/IntouchKtakizawa/personal-website/blob/main/cv/Kenta-Takizawa-CV.pdf)
+ · [CV](https://github.com/IntouchKtakizawa/personal-website/blob/main/cv/Kenta-Takizawa-CV.pdf)
 
 ## Selected projects
 
