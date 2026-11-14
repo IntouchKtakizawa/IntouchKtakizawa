@@ -14,6 +14,7 @@ Start with **StageWrite Studio**, **KineticForm**, and **Little World** for brow
 | [JARVIS](https://github.com/IntouchKtakizawa/jarvis-local-assistant) | Personal assistant with model tool calls, local memory, and interactive panels. | Node.js, browser JavaScript; live AI needs a configured local server and model connection. |
 | [DebateAI](https://github.com/IntouchKtakizawa/DebateAI) · [Demo](https://intouchktakizawa.github.io/DebateAI/) | Debate preparation with structured strategy, speech generation, and round memory. | TypeScript, Next.js; fixed public demo, live generation needs a model connection. |
 | [Personal portfolio](https://github.com/IntouchKtakizawa/personal-website) · [Visit](https://kentalabs.vercel.app) | Selected work and project links. | HTML, CSS, JavaScript; no build step. |
+| [DevFoundy's website ](https://devfoundy.github.io/DevFoundy/index.html#about) · [Visit](https://devfoundy.github.io/DevFoundy/index.html#about) | Website that I built with blogs and free courses. | HTML, CSS, Typescript, Rust; no build step. |
 
 ## How I build
 
