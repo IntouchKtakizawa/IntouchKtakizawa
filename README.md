@@ -1,4 +1,4 @@
-# Hi, I'm Kenta
+# Hi, I'm Kenta. Also known as the founder of Devfoundy
 
 I'm an indie software developer based in Bangkok. I'm interested in software, AI, web development, and building projects I can use, test, and keep improving.
 
