@@ -13,7 +13,7 @@ Start with **StageWrite Studio**, **KineticForm**, and **Little World** for brow
 | [Little World / AI Town](https://github.com/IntouchKtakizawa/little-world-ai-town) · [Try it](https://intouchktakizawa.github.io/little-world-ai-town/) | Resident, city, and world simulation with persistent saves and automated tests. | JavaScript, Canvas, Node.js; rule-based simulation, no language-model calls. |
 | [JARVIS](https://github.com/IntouchKtakizawa/jarvis-local-assistant) | Personal assistant with model tool calls, local memory, and interactive panels. | Node.js, browser JavaScript; live AI needs a configured local server and model connection. |
 | [DebateAI](https://github.com/IntouchKtakizawa/DebateAI) · [Demo](https://intouchktakizawa.github.io/DebateAI/) | Debate preparation with structured strategy, speech generation, and round memory. | TypeScript, Next.js; fixed public demo, live generation needs a model connection. |
-| [Foundy Flashcards] · [Visit](https://intouchktakizawa.github.io/Foundy-Flashcards/#/) | Selected work and project links. | HTML, CSS, JavaScript; no build step. |
+| [Foundy Flashcards] · [Visit](https://intouchktakizawa.github.io/Foundy-Flashcards/#/) | Open source flashcards tool that is more simple than Anki flashcards. | HTML, CSS, JavaScript; no build step. |
 | [DevFoundy's website ](https://devfoundy.github.io/DevFoundy/index.html#about) · [Visit](https://devfoundy.github.io/DevFoundy/index.html#about) | Website that I built with blogs and free courses. | HTML, CSS, Typescript, Rust; no build step. |
 
 ## How I build
