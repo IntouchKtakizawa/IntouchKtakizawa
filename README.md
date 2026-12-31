@@ -6,6 +6,8 @@ I build software for creative work, learning and everyday productivity. My focus
 
 [Personal portfolio](https://kentalabs.vercel.app/) · [DevFoundy](https://devfoundy.devfoundy.workers.dev/)
 
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:devfoundy@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/intouch-takizawa-063335326/) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/746212301874528336) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/devfoundy/) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@Devfoundy) [![X](https://img.shields.io/badge/X-181818?style=flat-square&logo=x&logoColor=white)](https://x.com/Devfoundy)
+
 ## Selected projects
 
 ### [StageWrite Studio 3](https://github.com/IntouchKtakizawa/stagewrite-ai) · [Open app](https://stagewrite.is-local.org/)
