@@ -36,15 +36,33 @@ An offline-first study platform with FSRS spaced repetition, active-recall exerc
 
 ## Tools & technologies
 
-| Area | Tools and technologies |
-| --- | --- |
-| Languages & scripting | TypeScript, JavaScript, HTML, CSS, Python (fundamentals), Luau, Rust (project experience) |
-| Web & mobile | React, Next.js, Vite, Tailwind CSS, Node.js, Express, React Native, Expo |
-| Native app toolchains | Tauri (desktop), Capacitor (mobile) |
-| Cloud & databases | Firebase, Firestore, IndexedDB, SQLite, Cloudflare, Vercel, GitHub Pages |
-| Development workflow | VS Code, Git, GitHub, GitHub Actions, Vitest, Playwright |
-| Game development & 3D | Blender, Roblox Studio, Rojo, Godot, Three.js, WebGL |
-| Media & live production | QLab, DAWs, MIDI, Web Audio, FFmpeg, Remotion |
+**Languages**
+
+![TypeScript, JavaScript, Python, HTML, CSS, Lua and Rust](https://skillicons.dev/icons?i=ts,js,py,html,css,lua,rust&theme=dark)
+
+Python fundamentals · Luau (Roblox) · Rust project experience
+
+**Web, mobile & desktop**
+
+![React, Next.js, Vite, Tailwind CSS, Node.js, Express and Tauri](https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,express,tauri&theme=dark)
+
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-181818?style=flat-square&logo=expo&logoColor=white) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white)
+
+**Development workflow & cloud**
+
+![VS Code, Git, GitHub, GitHub Actions, Firebase, SQLite, Cloudflare and Vercel](https://skillicons.dev/icons?i=vscode,git,github,githubactions,firebase,sqlite,cloudflare,vercel&theme=dark)
+
+IndexedDB · Firestore · GitHub Pages · Vitest · Playwright
+
+**Game development & 3D**
+
+![Blender, Godot, Three.js and WebGL](https://skillicons.dev/icons?i=blender,godot,threejs,webgl&theme=dark)
+
+![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-00A2FF?style=flat-square&logo=robloxstudio&logoColor=white) · Rojo
+
+**Media & live production**
+
+![FFmpeg](https://img.shields.io/badge/FFmpeg-198A00?style=flat-square&logo=ffmpeg&logoColor=white) · QLab · DAWs · MIDI · Web Audio · Remotion
 
 ## Beyond the code
 
