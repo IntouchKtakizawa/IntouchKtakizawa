@@ -34,6 +34,18 @@ An offline-first study platform with FSRS spaced repetition, active-recall exerc
 
 **Engineering:** React, TypeScript, FSRS, IndexedDB and Firebase.
 
+## Tools & technologies
+
+| Area | Tools and technologies |
+| --- | --- |
+| Languages & scripting | TypeScript, JavaScript, HTML, CSS, Python (fundamentals), Luau, Rust (project experience) |
+| Web & mobile | React, Next.js, Vite, Tailwind CSS, Node.js, Express, React Native, Expo |
+| Desktop development | Tauri, Capacitor |
+| Cloud & databases | Firebase, Firestore, IndexedDB, SQLite, Cloudflare, Vercel, GitHub Pages |
+| Development workflow | VS Code, Git, GitHub, GitHub Actions, Vitest, Playwright |
+| Game development & 3D | Blender, Roblox Studio, Rojo, Godot, Three.js, WebGL |
+| Media & live production | QLab, DAWs, MIDI, Web Audio, FFmpeg, Remotion |
+
 ## Beyond the code
 
 I'm interested in software engineering, music technology, interactive simulations and technical theatre. I develop projects iteratively, with an emphasis on usable interfaces, documentation, testing and maintainable code.
