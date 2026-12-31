@@ -40,7 +40,7 @@ An offline-first study platform with FSRS spaced repetition, active-recall exerc
 | --- | --- |
 | Languages & scripting | TypeScript, JavaScript, HTML, CSS, Python (fundamentals), Luau, Rust (project experience) |
 | Web & mobile | React, Next.js, Vite, Tailwind CSS, Node.js, Express, React Native, Expo |
-| Desktop development | Tauri, Capacitor |
+| Native app toolchains | Tauri (desktop), Capacitor (mobile) |
 | Cloud & databases | Firebase, Firestore, IndexedDB, SQLite, Cloudflare, Vercel, GitHub Pages |
 | Development workflow | VS Code, Git, GitHub, GitHub Actions, Vitest, Playwright |
 | Game development & 3D | Blender, Roblox Studio, Rojo, Godot, Three.js, WebGL |
