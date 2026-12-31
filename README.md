@@ -1,51 +1,38 @@
-# Hi, I'm Kenta 👋
+# Kenta Takizawa
 
-**Founder of DevFoundy · Independent software developer · Student**
+**Independent software developer · Founder of DevFoundy · Student**
 
-Based in Bangkok, Thailand, I build software at the intersection of technology, creativity and everyday problems. My interests span full-stack development, AI-assisted workflows, music technology, local-first applications and interactive simulations.
+I build software for creative work, learning and everyday productivity. My focus is on thoughtful interfaces, local-first architecture and tools that solve a real problem.
 
-[DevFoundy website](https://devfoundy.github.io/DevFoundy/index.html#about) · [StageWrite Studio](https://stagewrite.is-local.org/)
+[Personal portfolio](https://kentalabs.vercel.app/) · [DevFoundy](https://devfoundy.devfoundy.workers.dev/)
 
-## Featured projects
+## Selected projects
 
-| Project | What I'm building |
-| --- | --- |
-| [StageWrite Studio 3](https://github.com/IntouchKtakizawa/stagewrite-ai) · [Launch](https://stagewrite.is-local.org/) | Browser-based music production and songwriting workspace with timeline arrangement, piano roll, notation, sampled instruments and MIDI, MusicXML and audio export. |
-| [FoundyCanvas](https://github.com/IntouchKtakizawa/Foundy-Canvas) · [Launch](https://foundycanvas.is-a-fullstack.dev/app/) | Open-source, local-first visual workspace for brainstorming, mind maps and project planning. |
-| [FoundyChess](https://github.com/IntouchKtakizawa/FoundyChess) | Browser-based chess analysis, Stockfish-powered game review, opening study, puzzles and personalized practice. |
-| [FoundyOS](https://github.com/IntouchKtakizawa/FoundyOS) | Local-first browser desktop environment with window management, a virtual filesystem, integrated apps and offline support. |
-| [FoundyLedger](https://github.com/IntouchKtakizawa/FoundyFlow) | Personal finance record-keeping, transaction reconciliation, budgeting and audit tools. |
-| [FRONTLINE](https://github.com/IntouchKtakizawa/frontline) · [Play](https://intouchktakizawa.github.io/frontline/) | Browser-based 3D real-time strategy game built with TypeScript, Three.js and React. |
+### [StageWrite Studio 3](https://github.com/IntouchKtakizawa/stagewrite-ai) · [Open app](https://stagewrite.is-local.org/)
 
-## More projects
+A browser-based songwriting and music production workspace. Compose and arrange music with a multitrack timeline, piano roll, editable notation and sampled instruments. Import and export MIDI and MusicXML, or render a song to audio.
 
-- [KineticForm](https://github.com/IntouchKtakizawa/KineticForm) · [Demo](https://intouchktakizawa.github.io/KineticForm/) — workout planning and activity logging with React Native and Expo.
-- [Little World / AI Town](https://github.com/IntouchKtakizawa/little-world-ai-town) · [Demo](https://intouchktakizawa.github.io/little-world-ai-town/) — persistent, rule-based world simulation.
-- [JARVIS](https://github.com/IntouchKtakizawa/jarvis-local-assistant) — personal assistant with local memory and configurable model integrations.
-- [DebateAI](https://github.com/IntouchKtakizawa/DebateAI) · [Demo](https://intouchktakizawa.github.io/DebateAI/) — structured debate preparation and round memory.
-- [Foundy Flashcards](https://intouchktakizawa.github.io/Foundy-Flashcards/#/) — lightweight flashcard study tool.
+**Engineering:** TypeScript, Web Audio, VexFlow, IndexedDB, Vitest and Playwright.
 
-## Currently exploring
+### [FoundyCanvas](https://github.com/IntouchKtakizawa/Foundy-Canvas) · [Open app](https://foundycanvas.is-a-fullstack.dev/app/)
 
-- Desktop animal and ecosystem simulations
-- Local AI and media-processing workflows
-- Game development with Godot and Roblox Studio
-- Offline-first architecture and cross-platform applications
+A local-first visual planning workspace that connects brainstorming to execution. Mind maps, task dependencies, a Kanban board and a task list share the same underlying project data.
 
-## Technologies
+**Engineering:** React, TypeScript, React Flow, Zustand and IndexedDB.
 
-**Languages:** JavaScript, TypeScript, HTML, CSS
+### [Sleeve](https://github.com/IntouchKtakizawa/sleeve) · [Open app](https://sleeve.is-local.org/)
 
-**Frameworks and tools:** React, Next.js, React Native, Expo, Node.js, Vite, Three.js, Git, Blender, Godot
+A personal music rating journal with a cover-art-led interface, music discovery, listening-history import and a locally stored collection of ratings and notes.
 
-**Areas of interest:** Web Audio, local storage, AI integration, UI/UX, automated testing and software architecture.
+**Engineering:** React, TypeScript, Vite, music catalogue integrations and validated data backups.
 
-## How I build
+### [Foundy Flashcards](https://github.com/IntouchKtakizawa/Foundy-Flashcards) · [Open app](https://foundyflashcards.is-local.org/)
 
-I use AI-assisted development as part of an iterative engineering and learning workflow. I care about usable interfaces, clear documentation, testing, maintainability and being transparent about what a project can and cannot do.
+An offline-first study platform with FSRS spaced repetition, active-recall exercises and document-to-flashcard importing. Optional accounts add cross-device sync and deck sharing.
 
-My repositories include a mix of working applications, experiments and projects under active development. I'm always learning and interested in job shadowing, collaboration and understanding how professional software teams design, review and maintain their products.
+**Engineering:** React, TypeScript, FSRS, IndexedDB and Firebase.
 
----
+## Beyond the code
 
-*Build. Test. Learn. Repeat.*
+I'm interested in software engineering, music technology, interactive simulations and technical theatre. I develop projects iteratively, with an emphasis on usable interfaces, documentation, testing and maintainable code.
+
